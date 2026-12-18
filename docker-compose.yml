@@ -1,0 +1,18 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: smartderma-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - BACKEND_HOST=0.0.0.0
+      - BACKEND_PORT=8000
+      - CORS_ORIGINS=http://localhost:3000,http://localhost:5173,http://localhost:80,http://localhost
+      - MODELS_DIR=/app/models/weights
+      - OUTPUTS_DIR=/app/outputs
+    volumes:
+      - ./models/weights:/app/models/weights:ro
+      - ./outputs:/app/outputs:ro
+    restart: unless-stopped

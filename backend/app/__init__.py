@@ -1,0 +1,1 @@
+"""SmartDerma FastAPI backend package."""

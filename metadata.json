@@ -1,0 +1,6 @@
+{
+  "name": "SmartDerma – AI Powered Skin Assistant",
+  "description": "SmartDerma: An Explainable Deep Learning Framework for Skin Lesion Segmentation and Multi-Class Classification using U-Net, ResNet50, and Grad-CAM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
